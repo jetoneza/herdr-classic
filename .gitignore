@@ -1,4 +1,34 @@
+# This repo's work tree is the Herdr app's home (~/.config/herdr-app), where
+# Herdr reloads files live. Only the Herdr Classic theme is tracked; everything
+# else here (Herdr's own files, state, other layouts and mods) is ignored.
+/*
+!/.gitignore
+!/README.md
+!/RECIPE.md
+!/preview.png
+
+!/layouts/
+/layouts/*
+!/layouts/herdr-classic.json
+
+!/themes/
+/themes/*
+!/themes/alacritty-mocha.json
+
+!/mods/
+/mods/*
+!/mods/classic-tabs/
+!/mods/classic-new-menu/
+!/mods/agents-context/
+
+# Written by Herdr into every mod folder.
 gpui-kit.d.ts
 jsconfig.json
 __pycache__/
 .DS_Store
+
+# Usage caches the sidebar writes (Claude's limits from its status line, and any
+# other readings), wherever they land: Herdr's data folder or inside a mod.
+data/
+claude-weekly.json
+*.cache.json

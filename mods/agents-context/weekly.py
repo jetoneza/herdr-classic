@@ -7,7 +7,9 @@ import sys
 import tempfile
 import time
 
-CLAUDE_CACHE = Path(__file__).resolve().parents[2] / "data/agents-context/claude-weekly.json"
+# The Herdr home this script was run from (absolute, not resolved: the mod folder
+# may be a symlink into a repo, and the cache belongs to Herdr, not the repo).
+CLAUDE_CACHE = Path(os.path.abspath(__file__)).parents[2] / "data/agents-context/claude-weekly.json"
 
 
 def reading(used, reset):
