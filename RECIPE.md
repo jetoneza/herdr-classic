@@ -2,8 +2,6 @@
 
 The Herdr app dressed as the old terminal herdr: one flat Catppuccin Mocha surface, every word in a monospace Nerd Font, tabs as plain text cells with the shown one a solid blue block, and panes framed by square 1px lines that turn blue on focus. The sidebar is a full agent tree: spaces with their agents and sub-agents, harness icons, per-agent context-left meters, and Claude/Codex usage-limit bars at the bottom. The tab bar's `+` menu can open tmux, attaching to the session for the current folder or falling back to a `genesis` session.
 
-![Herdr Classic](preview.png)
-
 ## What you see
 
 Left to right, top to bottom:

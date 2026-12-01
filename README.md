@@ -2,8 +2,6 @@
 
 A layout for the [Herdr app](https://herdr.dev) that looks like the old terminal herdr: a flat Catppuccin Mocha surface, monospace everywhere, text tabs with a solid blue active tab, and square pane borders. It keeps a full agent sidebar (agent tree, harness icons, context meters, Claude/Codex usage limits) and adds a tmux option to the `+` menu.
 
-![Herdr Classic](preview.png)
-
 See [RECIPE.md](RECIPE.md) for exactly what it looks like, how it behaves and how it's built.
 
 ## Install
